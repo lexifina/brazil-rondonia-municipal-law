@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rondonia/municipal/acts",
+ "path": "brazil/rondonia/municipal/acts",
+ "acts": 46,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Rondônia (SAPL)",
+ "name": "Rondônia: municipal chambers",
+ "code": "BR-RO-MUNICIPAL",
+ "language": "pt",
+ "coverage": "46 acts, 46 dated versions from 2026-04-09 to 2026-10-28; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2026-04-09",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Rondônia (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
